@@ -1,0 +1,7 @@
+http://localhost:8080/api/cves/sync - method GET
+http://localhost:8080/api/cves/{cveId} -method GET eg- http://localhost:8080/cves/CVE-1999-0095
+http://localhost:8080/api/cves -method GET
+
+http://localhost:8080/cves/list    -method GET
+http://localhost:8080/cves/{cveId} -method GET , eg- http://localhost:8080/cves/CVE-1999-0095 
+
